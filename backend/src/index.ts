@@ -1,0 +1,1 @@
+console.log('SPtwin backend initialized');

@@ -1,0 +1,19 @@
+{
+  "name": "sptwin",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=@sptwin/backend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "build:backend": "npm run build --workspace=@sptwin/backend",
+    "typecheck:frontend": "npm run typecheck --workspace=frontend",
+    "typecheck:backend": "npm run typecheck --workspace=@sptwin/backend",
+    "typecheck": "npm run typecheck:frontend && npm run typecheck:backend",
+    "lint": "npm run lint --workspace=frontend"
+  }
+}
